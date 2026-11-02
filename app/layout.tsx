@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         url: POSTER,
         width: 1920,
         height: 1080,
-        alt: "PopsPineDev Automation — your strategy, executed. Never your private key.",
+        alt: "PopsPineDev Automation — your strategy, executed. Exactly as written.",
       },
     ],
     // 1080p here on purpose: the platforms that inline a video player fetch

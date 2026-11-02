@@ -27,11 +27,11 @@ export function Hero() {
             <h1 className="rv d1">
               Your strategy, executed.
               <br />
-              <span className="grad">Never your private key.</span>
+              <span className="grad">Exactly as written.</span>
             </h1>
             <p className="sub rv d2">
-              Your Pine strategy fires the alert. The order, the stop and the
-              exit land on Hyperliquid exactly as written — through a
+              Your Pine keeps running on TradingView; only the alert leaves.
+              The order, the stop and the exit land on Hyperliquid — through a
               permission you can read and revoke.
             </p>
             <ul className="claims rv d3">
@@ -129,6 +129,9 @@ export function Hero() {
             <p>
               Any Pine Script v6 strategy works — the template drops into your
               alert message and fills itself from your entries and exits.
+              Nothing is translated into another language or rebuilt in
+              another builder. Your Pine runs on TradingView; only the alert
+              leaves.
             </p>
           </div>
           <div className="jstep rv d1">
