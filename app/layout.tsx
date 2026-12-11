@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     "agent wallet",
     "TradingView to Hyperliquid",
   ],
+  appleWebApp: { title: "PopsPineDev" },
   icons: {
     icon: [{ url: FAVICON, type: "image/svg+xml" }],
     apple: [{ url: "/avatar.jpg", sizes: "240x240" }],
